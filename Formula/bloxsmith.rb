@@ -5,12 +5,12 @@
 class Bloxsmith < Formula
   desc "Bloxsmith — self-contained Infoblox BloxOne NOC dashboard (embedded UI + API proxy)."
   homepage "https://github.com/holland-built/bloxsmith"
-  version "3.213.0"
+  version "3.214.0"
   license "MIT"
 
   on_macos do
-    url "https://github.com/holland-built/bloxsmith/releases/download/v3.213.0/bloxsmith_3.213.0_macOS_universal.tar.gz"
-    sha256 "06a87bd195a778b9c7a03d6f28659a880ca04a79b7fb9c4ecc414be02398087b"
+    url "https://github.com/holland-built/bloxsmith/releases/download/v3.214.0/bloxsmith_3.214.0_macOS_universal.tar.gz"
+    sha256 "975d635c558aaa74bedce939e5a4beaab1c5bcd6789677fdb6ff50f5b17e7ac9"
 
     define_method(:install) do
       bin.install "bloxsmith"
@@ -19,15 +19,15 @@ class Bloxsmith < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/holland-built/bloxsmith/releases/download/v3.213.0/bloxsmith_3.213.0_linux_amd64.tar.gz"
-      sha256 "0daed46386041e376f2012153155fb5e8f544c0ca14358be358a3c5337e56b51"
+      url "https://github.com/holland-built/bloxsmith/releases/download/v3.214.0/bloxsmith_3.214.0_linux_amd64.tar.gz"
+      sha256 "16400cedc6d2cd04614763a79705bb6763f87a1f5f1b535e35a2b32fb833afdc"
       define_method(:install) do
         bin.install "bloxsmith"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/holland-built/bloxsmith/releases/download/v3.213.0/bloxsmith_3.213.0_linux_arm64.tar.gz"
-      sha256 "c1d94848aff44d444d896c3c4dc26d60002c72cf07c68cd42a3b7cd866090411"
+      url "https://github.com/holland-built/bloxsmith/releases/download/v3.214.0/bloxsmith_3.214.0_linux_arm64.tar.gz"
+      sha256 "b7aca3e8a8ebdfd238dff4d998bfa516bb2d36e984e3f4d8558f12fc774951cc"
       define_method(:install) do
         bin.install "bloxsmith"
       end
